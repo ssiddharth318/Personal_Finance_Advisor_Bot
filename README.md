@@ -3,6 +3,10 @@
 An AI-style personal finance assistant built with **Python, Flask, SQLite and JavaScript**.
 ## demovideo
 [https://drive.google.com/file/d/10QLrOJe_1k8uijebcJZht9ke12rQi7D6/view?usp=drivesdk]
+
+## Documentation                                                                                                                                                                                                                   [https://github.com/ssiddharth318/Personal_Finance_Advisor_Bot/blob/main/Personal_Finance_Advisor_Bot_%20document_final%20(5).pdf]
+
+
 ## Features
 - Income and expense tracking
 - Category-wise spending analysis
