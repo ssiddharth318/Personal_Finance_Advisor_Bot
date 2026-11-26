@@ -1,7 +1,8 @@
 # Personal Finance Advisor Bot 💰
 
 An AI-style personal finance assistant built with **Python, Flask, SQLite and JavaScript**.
-
+## demovideo
+[https://drive.google.com/file/d/10QLrOJe_1k8uijebcJZht9ke12rQi7D6/view?usp=drivesdk]
 ## Features
 - Income and expense tracking
 - Category-wise spending analysis
